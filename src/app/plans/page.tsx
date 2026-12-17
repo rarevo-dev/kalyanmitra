@@ -1,4 +1,5 @@
-import { PlanCards } from "@/components/plans/PlanCards";
+import { Suspense } from "react";
+import { PlansWithReturn } from "@/components/views/PlansReturn";
 import { Container, PageHero, SectionTitle } from "@/components/ui/Section";
 
 export const metadata = { title: "Plans — KalyanMithra" };
@@ -9,9 +10,7 @@ const faqs = [
   ["What happens when my plan ends?", "Unlocked profiles lock again. You can renew or choose a bigger plan at any time."],
 ];
 
-export default async function PlansPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const { from } = await searchParams;
-  const returnTo = typeof from === "string" && from.startsWith("/profiles/") ? from : undefined;
+export default function PlansPage() {
   return (
     <>
       <PageHero
@@ -23,7 +22,7 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
       <section className="py-16 md:py-24">
         <Container>
           <SectionTitle eyebrow="Choose your plan" title="Simple, honest pricing" className="mb-14" />
-          <PlanCards returnTo={returnTo} />
+          <Suspense><PlansWithReturn /></Suspense>
         </Container>
       </section>
       <section className="bg-sand py-16 md:py-20">

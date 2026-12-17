@@ -19,6 +19,10 @@ function toTitle(slug: string) {
     .join(" ");
 }
 
+export function generateStaticParams() {
+  return ["privacy", "terms", "membership", "faq", "careers"].map((s) => ({ slug: [s] }));
+}
+
 export default async function PlaceholderPage({ params }: { params: Promise<{ slug: string[] }> }) {
   const { slug } = await params;
   const root = slug[0];
