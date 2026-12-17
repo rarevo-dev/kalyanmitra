@@ -161,7 +161,7 @@ export function KalyanAssist() {
         <FloralDivider className="mb-14" />
         <div className="grid items-center gap-10 md:grid-cols-2 lg:gap-16">
           <div className="relative">
-            <FramedImage src="/images/hd/couple-lake.webp" className="aspect-[4/5]" />
+            <FramedImage src="/images/hd/assist-henna-hands.webp" className="aspect-[4/5]" />
             <div className="frame absolute -bottom-8 -right-4 hidden w-44 md:block lg:-right-10 lg:w-52">
               <div className="relative aspect-square">
                 <Image src="/images/hd/insta-3.webp" alt="" fill sizes="220px" className="object-cover" />
@@ -267,7 +267,7 @@ export function CtaBanner() {
     <section className="relative overflow-hidden">
       <div className="relative h-[420px] md:h-[460px] 2xl:h-[540px]">
         <div aria-hidden="true" className="pointer-events-none absolute inset-4 z-[1] border border-white/25 md:inset-8" />
-        <Image src="/images/hd/couple-street.webp" alt="" fill sizes="100vw" className="object-cover object-[center_40%]" />
+        <Image src="/images/hd/hero-couple-lights.webp" alt="" fill sizes="100vw" className="object-cover object-[center_40%]" />
         <div className="absolute inset-0 bg-black/65" />
         <div className="relative flex h-full flex-col items-center justify-center px-5 pt-10 text-center text-white">
           <p className="label-caps text-white/80">Begin today</p>

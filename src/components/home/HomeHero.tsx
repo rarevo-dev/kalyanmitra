@@ -28,7 +28,7 @@ export function HomeHero() {
     <section className="relative">
       <div className="relative h-[620px] overflow-hidden bg-brand-dark md:h-[640px] xl:h-[700px] 2xl:h-[780px]">
         <Image
-          src="/images/hd/couple-forest.webp"
+          src="/images/hero-bride.webp"
           alt="Indian bride in traditional bridal attire"
           fill
           priority
