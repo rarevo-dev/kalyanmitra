@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/kalyanmitra/_next/static/chunks/1iq6dsq-hahjh.js"
+4:"/kalyanmitra/_next/static/chunks/2qow2v7hg0f9v.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"$Sreact.suspense"
+c:"/kalyanmitra/_next/static/chunks/3v4s4gct3e4_a.js"
+d:I[50603,["$3","$4","$c"],"JournalView"]
+e:I[97367,["$3","$4"],"OutletBoundary"]
+11:"ViewportBoundary"
+12:I[97367,["$3","$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4"],"$13"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$b",null,{"children":["$","$Ld",null,{}]}],[["$","script","script-0",{"src":"/kalyanmitra/_next/static/chunks/3v4s4gct3e4_a.js","async":true}]],["$","$Le",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+1:[["children",{"s":"journal","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"The Journal — KalyanMithra"}],["$","meta","1",{"name":"description","content":"KalyanMithra is a premium Indian matrimonial platform with verified profiles, privacy-first matchmaking and personal support for families."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"u":"$@16","b":"Rz0WunBL-y6UMMCBGU24-"}
+f:null
+16:true
+9:300
+9:C
+7:"$undefined"
+15:"$undefined"
+10:"$undefined"

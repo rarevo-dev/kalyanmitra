@@ -1,0 +1,4 @@
+:HL["/kalyanmitra/_next/static/chunks/1n6c8wurqz-oz.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"Rz0WunBL-y6UMMCBGU24-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
