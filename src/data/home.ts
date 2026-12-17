@@ -335,13 +335,13 @@ export const stats = [
 ];
 
 export const pageHeroImages = {
-  about: hd("banner-mandap.webp"),
-  profiles: hd("insta-5.webp"),
-  stories: hd("insta-3.webp"),
-  journal: hd("blog-planning.webp"),
-  assist: hd("insta-1.webp"),
-  contact: hd("blog-family.webp"),
-  generic: hd("banner-mandap.webp"),
+  about: hd("couple-forest.webp"),
+  profiles: hd("couple-street.webp"),
+  stories: hd("couple-boat.webp"),
+  journal: hd("couple-lake.webp"),
+  assist: hd("couple-smile.webp"),
+  contact: hd("couple-path.webp"),
+  generic: hd("couple-forest.webp"),
 };
 
 export const assistPlans = [

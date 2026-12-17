@@ -16,7 +16,7 @@ export default function PlansPage() {
       <PageHero
         title="Membership Plans"
         crumbs={[{ label: "Home", href: "/home" }, { label: "Plans" }]}
-        image="/images/hd/hero-couple-lights.webp"
+        image="/images/hd/couple-street.webp"
         subtitle="Unlock names, clear photos and phone numbers of the profiles you like."
       />
       <section className="py-16 md:py-24">

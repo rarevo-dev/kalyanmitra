@@ -9,7 +9,7 @@ export default function RegisterPage() {
       title="Register Free"
       heading="Begin your journey"
       text="Create a free profile in under five minutes — for yourself or for a family member."
-      image="/images/hd/story-4.webp"
+      image="/images/hd/couple-garden-walk.webp"
     >
       <RegisterForm />
     </AuthShell>

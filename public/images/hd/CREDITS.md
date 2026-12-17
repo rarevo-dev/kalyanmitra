@@ -49,3 +49,10 @@ All website photos in `public/images/hd/` are from [Unsplash](https://unsplash.c
 | `profile-g3.jpg` | https://unsplash.com/photos/a-bride-and-groom-posing-for-a-picture-Y3QEAct9JT4 |
 
 Note: people in these photos are real models. Keep profile previews blurred and never present them as real members.
+| `couple-forest.webp` | https://unsplash.com/photos/a-couple-posing-for-a-picture-in-a-forest-1dzXfvALJxs |
+| `couple-street.webp` | https://unsplash.com/photos/man-and-woman-sitting-on-brown-wooden-floor-during-daytime-cf_ANOhY-i0 |
+| `couple-smile.webp` | https://unsplash.com/photos/a-smiling-couple-poses-outdoors-in-traditional-attire-yfUh_Cz_ETU |
+| `couple-garden-walk.webp` | https://unsplash.com/photos/a-man-and-a-woman-standing-together-in-a-park-WzlpRjUX1CQ |
+| `couple-boat.webp` | https://unsplash.com/photos/couple-sitting-on-a-boat-at-sunset-m1WjMkbakG0 |
+| `couple-lake.webp` | https://unsplash.com/photos/a-couple-sitting-together-on-a-boat-46jreOjxvTw |
+| `couple-path.webp` | https://unsplash.com/photos/a-man-and-a-woman-walking-down-a-path-Hv9Ez0CBpUE |

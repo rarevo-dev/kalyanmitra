@@ -9,7 +9,7 @@ export default function LoginPage() {
       title="Login"
       heading="Welcome back"
       text="Login with your mobile number. We will send a one-time code on WhatsApp or SMS."
-      image="/images/hd/story-6.webp"
+      image="/images/hd/couple-smile.webp"
     >
       <LoginForm />
     </AuthShell>

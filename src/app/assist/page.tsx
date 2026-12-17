@@ -17,7 +17,7 @@ export default function AssistPage() {
 
       <section className="py-16 md:py-24">
         <Container>
-          <FeatureBlock image="/images/hd/assist-henna-hands.webp" priority>
+          <FeatureBlock image="/images/hd/couple-lake.webp" priority>
             <p className="label-caps text-gold">How Assist works</p>
             <h2 className="title-serif mt-2 text-[28px] text-brand md:text-[34px]">We search, you decide</h2>
             <ol className="mt-5 space-y-3 text-[14px] leading-7 text-muted">

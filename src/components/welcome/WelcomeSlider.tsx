@@ -7,19 +7,19 @@ import { ChevronDown } from "lucide-react";
 
 const slides = [
   {
-    image: "/images/hd/hero-couple-lights.webp",
+    image: "/images/hd/couple-forest.webp",
     position: "50% 40%",
     title: <>Two Hearts <span className="amp text-gold">&amp;</span> One Forever</>,
     line: "Verified Indian matrimony — trusted by families since 2012",
   },
   {
-    image: "/images/hero-bride.webp",
+    image: "/images/hd/couple-smile.webp",
     position: "68% 40%",
     title: <>Where Love <span className="amp text-gold">&amp;</span> Family Meet</>,
     line: "Parents and partners, together at every step",
   },
   {
-    image: "/images/hd/banner-mandap.webp",
+    image: "/images/hd/couple-street.webp",
     position: "50% 50%",
     title: <>Your Story <span className="amp text-gold">&amp;</span> Ours Begin</>,
     line: "18,000+ couples found each other here",
